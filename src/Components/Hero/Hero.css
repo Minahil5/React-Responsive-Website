@@ -1,0 +1,90 @@
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    background: linear-gradient(rgba(8, 0, 58, 0.7), rgba(8, 0, 58, 0.7)), url('../../assets/hero.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    font-weight: 600;
+    margin: 0 auto 20px;
+    line-height: 1.4;
+}
+
+.hero-text p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    color: #fff;
+    text-align: center;
+}
+
+.hero .btn {
+    background: #fff;
+    color: #212EA0;
+    padding: 15px 35px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: scale(1.05);
+    background: #f0f0f0;
+}
+
+.hero .btn img {
+    width: 20px;
+    height: 20px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 800px) {
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        margin: 10px auto 20px;
+    }
+
+    .hero-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+}

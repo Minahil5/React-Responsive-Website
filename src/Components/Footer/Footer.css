@@ -1,0 +1,43 @@
+.footer {
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #676767;
+    padding: 15px 0;
+}
+
+.footer ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.footer-links li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-links li:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        display: block;
+        text-align: center;
+    }
+
+    .footer ul {
+        margin-top: 20px;
+    }
+}
